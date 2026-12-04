@@ -1,0 +1,29 @@
+[0m19:14:03.564500 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366a8dc910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366a8544d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366a8c98d0>]}
+
+
+============================== 19:14:03.599418 | 0072600c-1557-46e3-8656-110d1a2069b3 ==============================
+[0m19:14:03.599418 [info ] [MainThread]: Running with dbt=1.5.11
+[0m19:14:03.605225 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'send_anonymous_usage_stats': 'True'}
+[0m19:14:03.611532 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse dict {'dir': PosixPath('/root/.dbt')}
+[0m19:14:03.615821 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m19:14:03.637941 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m19:14:05.935402 [info ] [MainThread]: Profile lab7 written to /root/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m19:14:05.944403 [info ] [MainThread]: 
+Your new dbt project "lab7" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:14:05.960050 [debug] [MainThread]: Command `dbt init` succeeded at 19:14:05.952616 after 2.45 seconds
+[0m19:14:05.964491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366e9c0550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366e9c0e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77366e9c1590>]}
+[0m19:14:05.967631 [debug] [MainThread]: Flushing usage events
